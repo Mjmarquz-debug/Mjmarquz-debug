@@ -1,7 +1,7 @@
 <h1>👋 Hi, I'm Martin</h1>
 
 <strong>Frontend Developer</strong><br/>
-Frontend developer from Venezuela with 1+ years of experience building real-world projects.<br/>
+Full Stack developer from Venezuela with 2+ years of experience building real-world projects.<br/>
 
 ⚡ Passionate about UI/UX<br/>
 📈 Always learning and improving<br/>
