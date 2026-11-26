@@ -49,12 +49,3 @@ Full Stack developer from Venezuela with 2+ years of experience building real-wo
   <img src="https://img.shields.io/badge/SQLite-000?style=for-the-badge&logo=sqlite"/>
   <img src="https://img.shields.io/badge/Python-000?style=for-the-badge&logo=python"/>
 </p>
-
-
-## Goals
-
-- Find my first professional job
-- Grow as a Frontend Developer  
-- Build high-quality web applications  
-- Work in real-world teams  
-- Master React & TypeScript 
